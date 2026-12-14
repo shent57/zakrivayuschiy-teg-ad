@@ -1,11 +1,1 @@
-# Закрывающий тег
-
-Проектная работа Яндекс Практикума.
-
-[Репозиторий](https://github.com/shent57/zakrivayuschiy-teg-ad) · [Макет Figma](https://clck.ru/3MwWTW)
-
-Иллюстрация и иконки экспортированы из макета. Иллюстрация применяется с CSS-фильтрами, как в задании.
-
-## Локальный запуск
-
-Из корня репозитория запустите `python -m http.server 8000` и откройте [http://localhost:8000](http://localhost:8000). HTTP-сервер нужен для загрузки SVG-иконки дискеты.
+https://github.com/shent57/zakrivayuschiy-teg-ad
