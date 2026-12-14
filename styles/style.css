@@ -1,5 +1,5 @@
 .page {
-  min-inline-size: 320px;
+  min-inline-size: min(320px, 100%);
   min-block-size: 100dvb;
   padding-block: 100px;
   color: var(--accent-color, #000);
@@ -162,11 +162,9 @@
   transition: box-shadow 0.3s ease;
 }
 
-.button:focus {
-  outline: none;
-}
-
+.button:focus,
 .button:focus-visible {
+  outline: none;
   box-shadow: 2px 2px var(--accent-color, #000);
 }
 
@@ -230,7 +228,7 @@
   inline-size: min(353px, calc(100% - 34px));
   max-inline-size: none;
   border: 2px solid var(--accent-color, #000);
-  padding: 28px 30px;
+  padding: 28px;
   color: var(--accent-color, #000);
   font-family: var(--accent-font, monospace);
   font-size: 14px;

@@ -1,3 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-  <path d="M0 0h256v32h-256ZM0 32h32v224h-32ZM224 32h32v224h-32ZM160 64h32v32h-32ZM96 96h32v32h-32ZM64 128h32v32h-32ZM128 128h32v32h-32ZM192 128h32v32h-32ZM32 160h32v32h-32ZM160 160h32v32h-32ZM128 192h32v64h-32ZM32 224h96v32h-96ZM160 224h64v32h-64Z" />
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="favicon">
+<g id="favicon_2">
+<path d="M128 128H160V160H128V128Z" fill="black"/>
+<path d="M96 128V96H128V128H96Z" fill="black"/>
+<path d="M96 128V160H64V128H96Z" fill="black"/>
+<path d="M192 64H160V96H192V64Z" fill="black"/>
+<path d="M0 0V256H256V0H0ZM224 224H160V192H192V160H224V224ZM160 160H192V128H224V32H32V160H64V192H32V224H128V192H160V160Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+</g>
+</g>
 </svg>
